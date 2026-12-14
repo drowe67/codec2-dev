@@ -19,6 +19,14 @@ project(CODEC2
   LANGUAGES C
   )
 
+option(CODEC2_DEV_DEPRECATED_OK "Build the deprecated codec2-dev repo anyway" OFF)
+if(NOT CODEC2_DEV_DEPRECATED_OK)
+  message(FATAL_ERROR
+    "codec2-dev is deprecated and will be removed on 1 March 2027. "
+    "Please use https://github.com/drowe67/codec2 instead. "
+    "To build this deprecated version anyway, add -DCODEC2_DEV_DEPRECATED_OK=ON to your cmake command.")
+endif()
+
 include(GNUInstallDirs)
 mark_as_advanced(CLEAR
     CMAKE_INSTALL_BINDIR
