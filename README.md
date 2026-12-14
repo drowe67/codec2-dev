@@ -1,5 +1,5 @@
-> **Note**
-> This repo contains deprecated code, the latest code can be found at https://github.com/drowe67/codec2
+> [!WARNING]
+> This repo contains deprecated code, and will be removed on Mar 1 2027. the latest code can be found at https://github.com/drowe67/codec2
 
 # Codec 2 README
 
